@@ -6,9 +6,7 @@ The field of engineering is one which lives on innovation. The engineer finds fu
 | Deep Learning Toolbox | Facilitates pattern recognition in physical structures, behaviours, etc through the implementation of deep neural networks|
 | Statistics and Machine Learning Toolbox | Helps in the interpretation of data for critical decison making in dimensioning, failure calculations, etc |
 | Curve Fitting Toolbox | Useful for exploratory data analysis, preprocessing and post-processing of data, comparing candidate models, and removing outliers|
-
 | Optimization Toolbox | Through the employ of different solvers, this provides functions and iterations meant to find parameters that minimize or maximize objectives while satisfying defined constraints |
-
 | Symbolic Math Toolbox | Solves, visualizes and manipulates difficult mathematical problems without numerical error |
 | Mapping Toolbox | Supports a complete workflow for managing geographic data, creating colourful, intuitive maps |
 | Partial Differential Equation Toolbox | Solves PDEs from different engineering domains e.g. fluid mechanics, electrical engineering, etc allowing import and export of 2D and 3D geometries from STL or mesh data, as well as the automatic generation of meshes with triangular and tetrahedral elements. Postprocess results can also be explored and analyzed. |
