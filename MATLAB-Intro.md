@@ -1,5 +1,5 @@
 # Why would I want to use MATLAB as an engineer?
-The field of engineering is one which lives on innovation. The engineer finds fulfilment in constantly seeking the most efficient and optimal ways to carry out simple tasks and to solve complicated problems. The tools which programming languages like MATLAB provide are currently key in helping the engineer accompish this goal of moving from A to B in the most efficient way possible. Below is a table listing specific MATLAB toolboxes as wells as their applications in engineering.
+The field of engineering is one which lives on continuous improvement and innovation. The engineer finds fulfilment in constantly seeking the most efficient and optimal ways to carry out simple tasks and to solve complicated problems. The tools which programming languages like MATLAB provide are currently key in helping the engineer accompish this goal of moving from A to B in the most efficient way possible. Below is a table listing specific MATLAB toolboxes as wells as their applications in engineering.
 
 | MATLAB Toolbox | Application |
 ---|---
